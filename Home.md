@@ -1,5 +1,5 @@
 Welcome to the JJCron wiki!
 
 ## Table of Contents
-* [[JJCron]]
-* [[JJCronRM]]
+* [[JJCron]] - OUTDATED
+* [[JJCronRM]] - OUTDATED
