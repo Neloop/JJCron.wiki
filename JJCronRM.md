@@ -1,4 +1,4 @@
-# JJCronRM
+# JJCronRM - OUTDATED
 
 - [Build and Run](#build-and-run)
 - [Features](#features)
