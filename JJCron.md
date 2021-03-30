@@ -1,4 +1,4 @@
-# JJCron
+# JJCron - OUTDATED
 
 - [Build and Run](#build-and-run)
 - [Using as library](#using-as-library)
