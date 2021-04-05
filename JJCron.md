@@ -12,7 +12,7 @@
 - The easiest way to download **JJCron** is by using `git` versioning tool.
 - Whole project with submodules is then downloadable via git:
 ```
-$ git clone --recursive https://github.com/JJCron/JJCron.git
+$ git clone --recursive https://github.com/Neloop/JJCron.git
 ```
 - After this **JJCron** directory will be created in current one.
 
@@ -176,8 +176,8 @@ In `crontab` comments can be presented but only one liners are allowed. Comment 
 
 The heart of `JJCron` is `TaskScheduler` class which handles everything about tasks. It creates tasks, stores them and schedule them to specified timepoints. This class is used in `Core` which handles command line arguments and parsing tasks from `crontab`, this implies that `Core` is executable class with static main method and serves as entry point to application. Modularity of above stated is evident and it is easy to figure out that `TaskScheduler` class can be used as library in another programs.
 
-If `JJCron` is launched as remotely accessible instance (see [[command line parameters|Build and Run#command-line-parameters]] how to do that), then `ClientImpl` class is constructed in `Core`. This class handles creation of `RMI` registry and also serves as remotely accessible interface. There also has to be access to `TaskScheduler` from inside of `ClientImpl` in order to properly manage scheduled tasks.
+If `JJCron` is launched as remotely accessible instance (see [command line parameters](#command-line-parameters) how to do that), then `ClientImpl` class is constructed in `Core`. This class handles creation of `RMI` registry and also serves as remotely accessible interface. There also has to be access to `TaskScheduler` from inside of `ClientImpl` in order to properly manage scheduled tasks.
 
 Modularity of `JJCron` is also observable in other parts of project. All units, tasks, factory methods and even parsers are extendable/implementable and can be redefined thus other implementations can be used very easily.
 
-![Internal Architecture](https://rawgit.com/JJCron/JJCron/master/src/doc-files/architecture.svg)
+![Internal Architecture](https://github.com/Neloop/JJCron/blob/main/jjcron/src/doc-files/architecture.svg)

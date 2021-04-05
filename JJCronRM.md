@@ -11,7 +11,7 @@
 - The easiest way to download **JJCronRM** is by using `git` versioning tool.
 - Whole project with submodules is then downloadable via git:
 ```
-$ git clone --recursive https://github.com/JJCron/JJCronRM.git
+$ git clone --recursive https://github.com/Neloop/JJCronRM.git
 ```
 - After this `JJCronRM` directory will be created in current one.
 
@@ -40,7 +40,7 @@ Where relative or absolute path can be added to `JJCronRM.jar` and everything wi
 
 **JJCronRM** offers remote management of **JJCron** instances of cron-like application. Knowing this, features can be narrowed to comply this. Most of the features are related to controling cron on running, aka dynamically change its internal state. All features can be divided into two groups: _clients management_ and _tasks management_. Clients management generally means management of all actively connected clients. Tasks management concerns only tasks on one client which is currently active.
 
-![Layout](https://github.com/JJCron/JJCronRM/blob/master/src/doc-files/layout.png)
+![Layout](https://github.com/Neloop/JJCron/blob/main/jjcron-rm/src/doc-files/layout.png)
 
 ### Clients management
 Overall management of active clients, contains connecting, disconnecting and some other general work.
@@ -48,7 +48,7 @@ Overall management of active clients, contains connecting, disconnecting and som
 #### Connect to remote instance
 One of the key features which allows manager to actually connect to remote **JJCron** instance. This action can be done by clicking on `New connection` button in top left corner. Remote client has to be alive and active, there is no way how to launch not started client.
 
-![New connection](https://github.com/JJCron/JJCronRM/blob/master/src/doc-files/new-connection.png)
+![New connection](https://github.com/Neloop/JJCron/blob/main/jjcron-rm/src/doc-files/new-connection.png)
 
 After clicking on `New connection` button dialog with some client address information details should display. If given datas are correct then newly connected client should appear in _clients list area_ located at the left side of application.
 
@@ -73,7 +73,7 @@ Aka. force refetch of tasks from client. By default tasks lists are cached in ma
 #### Add task
 New tasks can be created and scheduled on connected client. This is done through `Add task` button which will launch dialog in which all needed details should be filled. After successful creation of new task, it will be sent to client and scheduled for execution, task list will be refreshed automatically.
 
-![Add task](https://github.com/JJCron/JJCronRM/blob/master/src/doc-files/add-task.png)
+![Add task](https://github.com/Neloop/JJCron/blob/main/jjcron-rm/src/doc-files/add-task.png)
 
 #### Delete task
 Clicking on `Delete task` button in _tasks action area_ will immediately delete currently selected task from client execution.
@@ -90,4 +90,4 @@ During work with remote manager there can be done changes to client which should
 
 Alongside UI classes there are parts which implements some kind of logic, although whole application serves purpose of management and most of the logic is provided on remotely accessible **JJCron** instances. Therefore in application there are more like holders, wrappers or helper structures.
 
-![Internal Architecture](https://rawgit.com/JJCron/JJCronRM/master/src/doc-files/architecture.svg)
+![Internal Architecture](https://github.com/Neloop/JJCron/blob/main/jjcron-rm/src/doc-files/architecture.svg)
